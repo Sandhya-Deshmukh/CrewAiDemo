@@ -1,0 +1,25 @@
+[project]
+name = "crewdemoapp"
+version = "0.1.0"
+description = "CrewDemoApp using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[anthropic,tools]==1.14.7",
+    "yfinance>=1.4.1",
+]
+
+[project.scripts]
+crewdemoapp = "crewdemoapp.main:run"
+run_crew = "crewdemoapp.main:run"
+train = "crewdemoapp.main:train"
+replay = "crewdemoapp.main:replay"
+test = "crewdemoapp.main:test"
+run_with_trigger = "crewdemoapp.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
